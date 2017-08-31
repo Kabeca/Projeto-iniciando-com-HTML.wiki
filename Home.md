@@ -31,8 +31,8 @@ Colocar o texto em <em>itálico</em></p>
 
 <p>&lt;p&gt;texto&lt;p&gt Define um parágrafo. O conteúdo do elemento &lt;p&gt;Fica em uma "box" (caixa)<br>
 &lt;br&gt;Cria uma quebra de linha.<br>
-&lt;div&gt;conteúdo&lt;div&gt Cria um elemento de recipiente de "box"<br>
-&lt;span&gt;conteúdo&lt;span&gt Cria um elemento de recipiente "inline"(alinhado).</p>
+&lt;div&gt;conteúdo&lt;/div&gt; Cria um elemento de recipiente de "box"<br>
+&lt;span&gt;conteúdo&lt;/span&gt; Cria um elemento de recipiente "inline"(alinhado).</p>
 
 </body>
 </html>
