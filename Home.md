@@ -1,8 +1,8 @@
-Welcome to the Projeto-iniciando-com-HTML wiki!
+
 <!DOCTYPE html>
 <html>
 <head>
-<title>Page Title</title>
+
 </head>
 <body>
 
