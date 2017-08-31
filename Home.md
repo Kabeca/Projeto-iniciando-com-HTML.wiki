@@ -26,13 +26,13 @@ Colocar o texto em <em>itálico</em></p>
 
 <h3>Atributos de HTML</h3>
 
-<p>Alguns elementos aceitam valores adicionais, chamados de <b>atributos</b>, nas tags de abertura. Os atributos dão informações adicionais ao navegador. Por exemplo a tag <em>anchor</em> pega um atributo chamado <em>href</em>, que define a URL para a qual aquele texto deve direcionar o leitor.<br>&lt;a href="url"&gtlink&lt;/a &gt Cria um hiperlink para o valor url do atributo href e o chama de <a href="https://pt.wikipedia.org/wiki/Links">link</a><br>&lt;img src="url"alt="text" &gt Exibe a imagem hospedada no valor "url" do atributo src (isso também pode ser o caminho para um arquivo local em seu computador). Caso a imagem não possa ser exibida, então o valor "text" do alt é mostrado.</p>
+<p>Alguns elementos aceitam valores adicionais, chamados de <b>atributos</b>, nas tags de abertura. Os atributos dão informações adicionais ao navegador. Por exemplo a tag <em>anchor</em> pega um atributo chamado <em>href</em>, que define a URL para a qual aquele texto deve direcionar o leitor.<br>&lt;a href="url"&gtlink&lt;/a&gt Cria um hiperlink para o valor url do atributo href e o chama de <a href="https://pt.wikipedia.org/wiki/Links">link</a><br>&lt;img src="url"alt="text" &gt Exibe a imagem hospedada no valor "url" do atributo src (isso também pode ser o caminho para um arquivo local em seu computador). Caso a imagem não possa ser exibida, então o valor "text" do alt é mostrado.</p>
 <h3>Mais elementos de HTML</h3>
 
-<p>&lt;p &gt;text &lt;/p &gt Define um parágrafo. O conteúdo do elemento &lt;p&gt;Fica em uma "box" (caixa)<br>
-&lt;br &gt;Cria uma quebra de linha.<br>
-&lt;div&gt;content &lt;/div &gt Cria um elemento de recipiente de "box"<br>
-&lt;span&gt;content &lt;/span &gt Cria um elemento de recipiente "inline"(alinhado).</p>
+<p>&lt;p&gt;texto&lt;/p&gt Define um parágrafo. O conteúdo do elemento &lt;p&gt;Fica em uma "box" (caixa)<br>
+&lt;br&gt;Cria uma quebra de linha.<br>
+&lt;div&gt;conteúdo&lt;/div&gt Cria um elemento de recipiente de "box"<br>
+&lt;span&gt;conteúdo&lt;/span&gt Cria um elemento de recipiente "inline"(alinhado).</p>
 
 </body>
 </html>
